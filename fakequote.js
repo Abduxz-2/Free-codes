@@ -52,7 +52,7 @@ async function sendWithQuote(sock, jid, content, quoted = contactQuote()) {
 
 module.exports = { contactQuote, textQuote, sendWithQuote, BRAND };
 
-*/  Usage in a command:
+/* Usage in a command:
 const { sendWithQuote, textQuote, contactQuote } = require('./fakequote');
 
 // Branded contact-card quote
@@ -67,4 +67,4 @@ await sendWithQuote(
 );
 
 // Custom contact name
-await sendWithQuote(sock, m.key.remoteJid, 'Done ✅', contactQuote('DU-X BOT'));*/
+await sendWithQuote(sock, m.key.remoteJid, 'Done ✅', contactQuote('DU-X BOT')); /*
