@@ -115,7 +115,7 @@ Found a bug or have an idea? Open an issue or send a pull request.
 ## 📩 Contact
 
 - 🌐 Website: [abduxz.zone.id](https://abduxz.zone.id)
-- 💬 WhatsApp: [wa.me/94XXXXXXXXX](https://wa.me/94XXXXXXXXX)
+- 💬 WhatsApp: [wa.me/94XXXXXXXXX](https://wa.me/94771062660)
 - 📢 WhatsApp Channel: Abduxz Ofc
 - 👤 Developer: @abduxz
 
